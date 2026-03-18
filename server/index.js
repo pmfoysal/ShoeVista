@@ -12,6 +12,9 @@ app.use(cors());
 
 app.use(express.json());
 
+// Added the api routes in the express middleware
+app.use("/api", router);
+
 const PORT = process.env.PORT || 5000;
 
 const connectDB = async () => {
